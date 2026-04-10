@@ -1,0 +1,10 @@
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "sjsalgogservice",
+    "main": "src/worker.js",
+    "compatibility_date": "2026-04-10",
+    "assets": {
+        "binding": "ASSETS",
+        "directory": "design"
+    }
+}

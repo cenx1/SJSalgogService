@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="da"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "primary": "#f0f000",
+                "on-primary": "#000000",
+                "background": "#0a0a0a",
+                "on-background": "#ffffff",
+                "surface": "#141414",
+                "on-surface": "#ffffff",
+                "surface-variant": "#1f1f1f",
+                "on-surface-variant": "#a3a3a3",
+                "outline": "#333333",
+                "secondary": "#262626",
+                "accent": "#f0f000"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "1rem",
+                "full": "9999px"
+            },
+            "fontFamily": {
+                "headline": ["Manrope", "sans-serif"],
+                "body": ["Manrope", "sans-serif"],
+                "label": ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-neon-gradient {
+            background: linear-gradient(90deg, #f0f000 0%, #ffffff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-neon-glow {
+            box-shadow: 0 0 20px rgba(240, 240, 0, 0.3);
+        }
+        .border-neon {
+            border-left: 4px solid #f0f000;
+        }
+        .map-grayscale {
+            filter: grayscale(100%) invert(90%) contrast(90%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary">
+<!-- Navigation -->
+<nav class="sticky top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-outline">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-black italic text-[#fefe23] tracking-tighter font-headline">SJ Salg og Service</div>
+<div class="hidden md:flex items-center space-x-8 font-headline font-bold text-xs uppercase tracking-widest">
+<a class="text-primary transition-all duration-200" href="#">Forside</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-200" href="#">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-200" href="#">Om os</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-200" href="#">Kontakt</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-headline font-black text-xs uppercase tracking-wider hover:bg-white transition-all duration-200">Book tid</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[80vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,rgba(240,240,0,0.08),transparent_50%)]"></div>
+<div class="max-w-7xl mx-auto px-8 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 z-10">
+<span class="inline-block px-4 py-1 border border-primary text-primary text-[10px] font-black tracking-[0.3em] uppercase mb-8">Etableret 2005 • Brædstrup</span>
+<h1 class="text-6xl md:text-8xl font-headline font-black text-on-surface leading-none tracking-tighter mb-8 uppercase italic">
+                    Præcision i <br/> <span class="text-neon-gradient">hver detalje</span>
+</h1>
+<p class="text-xl text-on-surface-variant mb-10 max-w-xl leading-relaxed">
+                    SJ Salg og Service A/S – Din specialist i VAG-gruppen og alle moderne bilmærker. Vi kombinerer høj faglighed med tysk kvalitet.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-10 py-5 rounded font-headline font-black text-sm uppercase tracking-widest hover:scale-105 transition-all bg-neon-glow">Se vores ydelser</button>
+<button class="border border-outline text-on-surface px-10 py-5 rounded font-headline font-bold text-sm uppercase tracking-widest hover:bg-surface transition-colors">Kontakt os</button>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-square bg-surface border border-outline p-2 rotate-3 hover:rotate-0 transition-transform duration-500">
+<img alt="Modern Facility" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACiRXGlEKUHSjnZN-K2R8U8CO1aKCFZlLrgcL1CmwpsTlVthFbF_2Pnv2VZDQgFwBMFvsAg8af3K2zU1mKzcAbszLNC7p-lcalDZQytSrSDelLnFlSzqm_jJEYofddhZouylt8771GwxQbzBR59QsgTSCR1POwF_vqpm302T5F-9oII8NzbAPH6fkrulyY2RSk1U9BcFot9E51h7NDemkbmmAxJ2BuhJjCaQWbU7DpllcTiRUxM43Ob1_qZmZUcHdiYZQ12FQDi-aI"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-primary text-on-primary p-6 font-headline font-black italic uppercase text-2xl">
+                    800m2 <br/><span class="text-sm not-italic tracking-normal">MODERNE VÆRKSTED</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Values Section -->
+<section class="py-32 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-16">
+<div class="space-y-6">
+<div class="h-1 w-12 bg-primary"></div>
+<h2 class="text-4xl font-headline font-black uppercase italic leading-tight">Vores DNA:<br/>Kvalitet &amp; Tillid</h2>
+<p class="text-on-surface-variant leading-relaxed">Grundlagt af Søren Jørgensen i 2005. Siden 2012 har vi opereret fra vores moderne 800m2 faciliteter i Brædstrup.</p>
+</div>
+<div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="p-8 border border-outline hover:border-primary transition-colors group">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">workspace_premium</span>
+<h3 class="text-xl font-headline font-bold mb-4 uppercase">Specialister</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Eksperter i VW, Audi, Seat og Skoda. Vi servicerer naturligvis alle mærker med samme præcision.</p>
+</div>
+<div class="p-8 border border-outline hover:border-primary transition-colors group">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">handshake</span>
+<h3 class="text-xl font-headline font-bold mb-4 uppercase">Tæt Kontakt</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Vi tror på dialog før, under og efter dit besøg. Din tryghed er vores højeste prioritet.</p>
+</div>
+<div class="p-8 border border-outline hover:border-primary transition-colors group">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">precision_manufacturing</span>
+<h3 class="text-xl font-headline font-bold mb-4 uppercase">Egen Import</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Reservedele i topkvalitet via egen import fra Tyskland og førende grossister.</p>
+</div>
+<div class="p-8 border border-outline hover:border-primary transition-colors group">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">groups</span>
+<h3 class="text-xl font-headline font-bold mb-4 uppercase">Erhverv &amp; Privat</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Skræddersyede løsninger til både private bilejere og professionelle vognparker.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Performance Section -->
+<section class="py-24 bg-background">
+<div class="max-w-7xl mx-auto px-8 border-y border-outline py-16">
+<div class="flex flex-col md:flex-row justify-between gap-12">
+<div class="flex-1 border-neon pl-6">
+<div class="text-5xl font-headline font-black text-primary mb-2 italic">2005</div>
+<div class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Grundlagt af Søren Jørgensen</div>
+</div>
+<div class="flex-1 border-neon pl-6">
+<div class="text-5xl font-headline font-black text-primary mb-2 italic">800m2</div>
+<div class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Moderne Faciliteter</div>
+</div>
+<div class="flex-1 border-neon pl-6">
+<div class="text-5xl font-headline font-black text-primary mb-2 italic">100%</div>
+<div class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Kvalitetsdele &amp; Import</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Service Quote Section -->
+<section class="py-32 relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 grayscale pointer-events-none">
+<img alt="Engine" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFxwE1A5SzTDYcsh-s4PBCwnvThj0kWSonAo20qb7d0mkxFhdVcl7xBjdb5eKJAE1-Jz51qgRzd0vDqdm04sSFwOQC9tNqaFICm9ZslGtjqjbo-erBEzGMLG3Kt6MU2K6rdUTrhmcP3hDePGtJ_VW7UBGmp5tPANdCdIO9GFbkW2ULJhmFW-n5qu1o2tAricTD32_k7u81k2r4H5GiVRJuU5Hgo_NSrdjGYLQIHDdoAKrt8rLCfdriB0cwpQidQjVTXbUna8-MIq-e"/>
+</div>
+<div class="max-w-4xl mx-auto px-8 relative z-10 text-center">
+<h2 class="text-5xl font-headline font-black uppercase italic mb-8">Klar til service?</h2>
+<p class="text-on-surface-variant text-lg mb-12">Oplev forskellen ved et værksted, hvor professionalismen er i top og kunden altid er i centrum.</p>
+<div class="bg-surface p-10 border border-outline text-left">
+<form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-[10px] font-black uppercase tracking-widest text-primary mb-2">Navn</label>
+<input class="w-full bg-background border border-outline rounded p-4 text-sm focus:border-primary focus:ring-0 transition-all" placeholder="Dit navn" type="text"/>
+</div>
+<div>
+<label class="block text-[10px] font-black uppercase tracking-widest text-primary mb-2">Telefon</label>
+<input class="w-full bg-background border border-outline rounded p-4 text-sm focus:border-primary focus:ring-0 transition-all" placeholder="Telefonnummer" type="tel"/>
+</div>
+<div class="md:col-span-2">
+<label class="block text-[10px] font-black uppercase tracking-widest text-primary mb-2">Besked</label>
+<textarea class="w-full bg-background border border-outline rounded p-4 text-sm focus:border-primary focus:ring-0 transition-all" placeholder="Hvad kan vi hjælpe med?" rows="4"></textarea>
+</div>
+<button class="md:col-span-2 bg-primary text-on-primary font-headline font-black py-5 uppercase tracking-widest hover:bg-white transition-all italic text-lg" type="submit">Send Forespørgsel</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Maps Section -->
+<section class="w-full relative bg-surface border-t border-outline">
+<div class="max-w-7xl mx-auto px-8 pt-20 pb-12 flex flex-col md:flex-row justify-between items-end gap-6">
+<div>
+<div class="h-1 w-12 bg-primary mb-6"></div>
+<h2 class="text-5xl font-headline font-black uppercase italic leading-none">Her finder du os</h2>
+<p class="mt-4 text-on-surface-variant text-sm uppercase tracking-widest font-bold">Besøg vores moderne værksted i Brædstrup</p>
+</div>
+<a class="bg-surface border border-outline text-on-surface px-8 py-4 rounded font-headline font-black text-xs uppercase tracking-[0.2em] hover:bg-primary hover:text-on-primary transition-all duration-300 flex items-center gap-3" href="https://www.google.com/maps/search/?api=1&amp;query=SJ+Salg+og+Service+Brædstrup" target="_blank">
+<span class="material-symbols-outlined text-base">directions</span>
+Åbn i Google Maps
+</a>
+</div>
+<div class="w-full h-[500px] bg-background relative overflow-hidden group">
+<iframe allowfullscreen="" class="w-full h-full grayscale invert opacity-80 contrast-[1.1] transition-all duration-700 group-hover:grayscale-0 group-hover:invert-0 group-hover:opacity-100" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2238.1693046757623!2d9.608381812678602!3d55.91187497302488!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x464c7943d2c67319%3A0xc3f587289b4f9797!2sSJ%20Salg%20og%20Service%20A%2FS!5e0!3m2!1sda!2sdk!4v1715694821045!5m2!1sda!2sdk" style="border:0;"></iframe>
+<div class="absolute inset-0 pointer-events-none border-y border-outline/50"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-outline py-20">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-4 gap-16">
+<div class="md:col-span-2">
+<div class="text-2xl font-black tracking-tighter text-on-background font-headline uppercase italic mb-8">
+                SJ <span class="text-primary">SALG &amp; SERVICE</span>
+</div>
+<p class="text-on-surface-variant max-w-sm leading-relaxed text-sm mb-8">
+                Høj professionalism og tæt kundekontakt siden 2005. Vi leverer kvalitet og effektivitet til både private og erhverv.
+            </p>
+<div class="flex gap-4">
+<div class="w-10 h-10 border border-outline flex items-center justify-center hover:border-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-sm">share</span>
+</div>
+<div class="w-10 h-10 border border-outline flex items-center justify-center hover:border-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-sm">mail</span>
+</div>
+</div>
+</div>
+<div>
+<h4 class="text-xs font-black uppercase tracking-[0.2em] text-primary mb-8">Information</h4>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">Om virksomheden</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Vores værksted</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Privatlivspolitik</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Handelsbetingelser</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-xs font-black uppercase tracking-[0.2em] text-primary mb-8">Lokation</h4>
+<div class="text-sm text-on-surface-variant leading-relaxed">
+                SJ Salg og Service A/S<br/>
+                8740 Brædstrup<br/>
+                Danmark<br/><br/>
+<span class="text-on-surface font-bold tracking-widest">+45 12 34 56 78</span>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-20 pt-8 border-t border-outline flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">
+<div>© 2024 SJ Salg og Service A/S. Alle rettigheder forbeholdes.</div>
+<div class="flex gap-8">
+<span>Specialist i VAG-Gruppen</span>
+<span>Design: Velocity Dark</span>
+</div>
+</div>
+</footer>
+</body></html>
